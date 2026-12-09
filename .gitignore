@@ -1,0 +1,16 @@
+# Operating System Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local Database Credentials Overrides
+config/config.local.php
+java/db.properties
+
+# Compiled Java Bytecode
+java/*.class
+
+# Logs & Temporary Files
+*.log
+*.tmp
+uploads/products/prod_*
